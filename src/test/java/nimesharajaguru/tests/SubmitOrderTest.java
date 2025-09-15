@@ -59,6 +59,8 @@ public class SubmitOrderTest extends BaseTest {
 		Assert.assertTrue(confirmMessage.equalsIgnoreCase("THANKYOU FOR THE ORDER"));
 		
 		
+
+		//new comments are added
 		}
 		
 		
